@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+//import React, { useState } from "react";
 
 import Form from "./Form"; 
 import "./App.css";
@@ -9,11 +9,12 @@ import "./App.css";
  import Img from "./img";
  import Pdf from "./Pdf";
 export default function App() {
-  const [tool, setTool] = useState(null);
+  //const [tool, setTool] = useState(null);
 
   return (
     <>
 <Form/>
+
 {/*    
     <Img/>
     <Word/>
